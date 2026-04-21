@@ -3,13 +3,12 @@ import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import { AuthProvider } from './contexts/AuthContext'
 import { RequireAuth, GuestOnly, NotFoundPage } from './pages/NotFound'
 
-// Pages (lazy-loaded for perf)
-import LoginPage from './pages/LoginPage'
-import AuthCallbackPage from './pages/AuthCallbackPage'
-import DashboardPage from './pages/DashboardPage'
-import RepositoryDetailPage from './pages/RepositoryDetailPage'
-import ReviewDetailPage from './pages/ReviewDetailPage'
-import InstallationsPage from './pages/InstallationsPage'
+import LoginPage            from './pages/LoginPage'
+import AuthCallbackPage     from './pages/AuthCallbackPage'
+import DashboardPage        from './pages/dashboard/DashboardPage'
+import RepositoryDetailPage from './pages/repository/RepositoryDetailPage'
+import ReviewDetailPage     from './pages/review/ReviewDetailPage'
+import InstallationsPage    from './pages/installations/InstallationsPage'
 
 export default function App() {
   return (

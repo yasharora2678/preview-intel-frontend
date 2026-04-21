@@ -1,7 +1,7 @@
 import React from 'react'
 import { Navigate, useLocation } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
-import { PageLoader } from '../components/common/UI'
+import { PageLoader } from '../components/ui'
 
 // ─── 404 Page ────────────────────────────────────────────────────
 export function NotFoundPage() {

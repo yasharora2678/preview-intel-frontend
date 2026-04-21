@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAuth } from '../contexts/AuthContext'
-import { Spinner } from '../components/common/UI'
+import { Spinner } from '../components/ui'
 
 export default function AuthCallbackPage() {
   const { loginWithToken } = useAuth()
